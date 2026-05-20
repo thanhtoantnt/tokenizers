@@ -31,7 +31,7 @@ Source = "https://github.com/huggingface/tokenizers"
 
 
 [project.optional-dependencies]
-testing = ["pytest", "pytest-asyncio", "requests", "numpy", "datasets", "ruff", "ty"]
+testing = ["pytest", "pytest-asyncio", "requests", "numpy", "datasets", "ruff", "ty", "hypothesis>=6.0"]
 docs = ["sphinx", "sphinx_rtd_theme", "setuptools_rust"]
 dev = ["tokenizers[testing]"]
 
